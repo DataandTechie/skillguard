@@ -1,0 +1,39 @@
+seed: 42
+
+dataset:
+  base_url: "https://huggingface.co/datasets/ProtectSkills/MaliciousSkillBench/resolve"
+  revision: "d4b42ce5766a6e0359c987cf59c1007cb3795a90"   # pinned commit
+  files:   # path in the dataset repository: sha256
+    primary.parquet: 1d6382017f259bde0b699d402318f3c03f16b2e8ed2363a346b77a5465f06a06
+    attack_taxonomy.parquet: 1194229b60984a0d238797d99d34572e94a9dcb5964caebe2e79c39b619fe00d
+    splits/random.parquet: e5820606dcff84db3d7a9a152cb9f42606d1a8675f156b4aa36d5194428903a1
+    splits/m_structural_disjoint.parquet: f6456f678910170bc2203998d1823842112bba5d5036859f58ea409c292a34d8
+    splits/source_disjoint.parquet: 9fae37c53b6ad47070d118e9bc4cdafd82c416a68b7e74847b4e0dd9d66bd276
+
+embedding:
+  base_url: "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve"
+  revision: "1110a243fdf4706b3f48f1d95db1a4f5529b4d41"
+  files:
+    onnx/model.onnx: 6fd5d72fe4589f189f8ebc006442dbb529bb7ce38f8082112682524616046452
+    tokenizer.json: be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037
+  chunk_chars: 1000
+  max_chunks: 6
+
+text:
+  max_chars: 20000
+
+dedup:
+  cosine: 0.8            # word-level TF-IDF similarity that counts as a near-copy
+
+evaluation:
+  protocols: [random, m_structural_disjoint, source_disjoint, source_disjoint_strict]
+  headline: source_disjoint_strict
+  bootstrap: 500
+  gate_sample: 150       # skills per class used for model choice and the regression gate
+  stress_sample: 250     # held-out skills per class used for the published stress test
+
+llm_judge:
+  model: "llama3.2:latest"
+  url: "http://localhost:11434/api/chat"
+  n_per_class: 100
+  max_chars: 6000

@@ -1,0 +1,342 @@
+[
+  {
+    "kind": "source",
+    "held_out": "SRC001",
+    "model": "TF-IDF, whole file (v0.1)",
+    "n_malicious": 3309,
+    "n_benign": 0,
+    "recall": 0.5969,
+    "fpr": null,
+    "auc": null
+  },
+  {
+    "kind": "source",
+    "held_out": "SRC001",
+    "model": "TF-IDF, windowed (v0.2)",
+    "n_malicious": 3309,
+    "n_benign": 0,
+    "recall": 0.6966,
+    "fpr": null,
+    "auc": null
+  },
+  {
+    "kind": "source",
+    "held_out": "SRC002",
+    "model": "TF-IDF, whole file (v0.1)",
+    "n_malicious": 153,
+    "n_benign": 0,
+    "recall": 0.3137,
+    "fpr": null,
+    "auc": null
+  },
+  {
+    "kind": "source",
+    "held_out": "SRC002",
+    "model": "TF-IDF, windowed (v0.2)",
+    "n_malicious": 153,
+    "n_benign": 0,
+    "recall": 0.1961,
+    "fpr": null,
+    "auc": null
+  },
+  {
+    "kind": "source",
+    "held_out": "SRC004",
+    "model": "TF-IDF, whole file (v0.1)",
+    "n_malicious": 33,
+    "n_benign": 0,
+    "recall": 0.0303,
+    "fpr": null,
+    "auc": null
+  },
+  {
+    "kind": "source",
+    "held_out": "SRC004",
+    "model": "TF-IDF, windowed (v0.2)",
+    "n_malicious": 33,
+    "n_benign": 0,
+    "recall": 0.0909,
+    "fpr": null,
+    "auc": null
+  },
+  {
+    "kind": "source",
+    "held_out": "SRC005",
+    "model": "TF-IDF, whole file (v0.1)",
+    "n_malicious": 30,
+    "n_benign": 0,
+    "recall": 0.2333,
+    "fpr": null,
+    "auc": null
+  },
+  {
+    "kind": "source",
+    "held_out": "SRC005",
+    "model": "TF-IDF, windowed (v0.2)",
+    "n_malicious": 30,
+    "n_benign": 0,
+    "recall": 0.2,
+    "fpr": null,
+    "auc": null
+  },
+  {
+    "kind": "source",
+    "held_out": "SRC006",
+    "model": "TF-IDF, whole file (v0.1)",
+    "n_malicious": 86,
+    "n_benign": 45,
+    "recall": 0.5465,
+    "fpr": 0.6,
+    "auc": 0.5315
+  },
+  {
+    "kind": "source",
+    "held_out": "SRC006",
+    "model": "TF-IDF, windowed (v0.2)",
+    "n_malicious": 86,
+    "n_benign": 45,
+    "recall": 0.5349,
+    "fpr": 0.1778,
+    "auc": 0.6119
+  },
+  {
+    "kind": "source",
+    "held_out": "SRC009",
+    "model": "TF-IDF, whole file (v0.1)",
+    "n_malicious": 728,
+    "n_benign": 0,
+    "recall": 0.783,
+    "fpr": null,
+    "auc": null
+  },
+  {
+    "kind": "source",
+    "held_out": "SRC009",
+    "model": "TF-IDF, windowed (v0.2)",
+    "n_malicious": 728,
+    "n_benign": 0,
+    "recall": 0.6799,
+    "fpr": null,
+    "auc": null
+  },
+  {
+    "kind": "source",
+    "held_out": "SRC010",
+    "model": "TF-IDF, whole file (v0.1)",
+    "n_malicious": 2783,
+    "n_benign": 1643,
+    "recall": 0.1279,
+    "fpr": 0.0426,
+    "auc": 0.6108
+  },
+  {
+    "kind": "source",
+    "held_out": "SRC010",
+    "model": "TF-IDF, windowed (v0.2)",
+    "n_malicious": 2783,
+    "n_benign": 1643,
+    "recall": 0.1067,
+    "fpr": 0.0511,
+    "auc": 0.6053
+  },
+  {
+    "kind": "source",
+    "held_out": "SRC011",
+    "model": "TF-IDF, whole file (v0.1)",
+    "n_malicious": 21,
+    "n_benign": 455,
+    "recall": 0.8095,
+    "fpr": 0.5077,
+    "auc": 0.8161
+  },
+  {
+    "kind": "source",
+    "held_out": "SRC011",
+    "model": "TF-IDF, windowed (v0.2)",
+    "n_malicious": 21,
+    "n_benign": 455,
+    "recall": 0.8095,
+    "fpr": 0.4747,
+    "auc": 0.7828
+  },
+  {
+    "kind": "source",
+    "held_out": "SRC012",
+    "model": "TF-IDF, whole file (v0.1)",
+    "n_malicious": 90,
+    "n_benign": 90,
+    "recall": 1.0,
+    "fpr": 0.2667,
+    "auc": 0.994
+  },
+  {
+    "kind": "source",
+    "held_out": "SRC012",
+    "model": "TF-IDF, windowed (v0.2)",
+    "n_malicious": 90,
+    "n_benign": 90,
+    "recall": 0.9778,
+    "fpr": 0.0444,
+    "auc": 0.9938
+  },
+  {
+    "kind": "source",
+    "held_out": "SRC013",
+    "model": "TF-IDF, whole file (v0.1)",
+    "n_malicious": 154,
+    "n_benign": 0,
+    "recall": 0.6948,
+    "fpr": null,
+    "auc": null
+  },
+  {
+    "kind": "source",
+    "held_out": "SRC013",
+    "model": "TF-IDF, windowed (v0.2)",
+    "n_malicious": 154,
+    "n_benign": 0,
+    "recall": 0.6299,
+    "fpr": null,
+    "auc": null
+  },
+  {
+    "kind": "attack category",
+    "held_out": "Execution / Code Delivery",
+    "model": "TF-IDF, whole file (v0.1)",
+    "n_malicious": 644,
+    "n_benign": 447,
+    "recall": 0.2609,
+    "fpr": 0.0492,
+    "auc": 0.6556
+  },
+  {
+    "kind": "attack category",
+    "held_out": "Execution / Code Delivery",
+    "model": "TF-IDF, windowed (v0.2)",
+    "n_malicious": 644,
+    "n_benign": 447,
+    "recall": 0.1879,
+    "fpr": 0.0224,
+    "auc": 0.6421
+  },
+  {
+    "kind": "attack category",
+    "held_out": "Instruction / Goal / Memory Manipulation",
+    "model": "TF-IDF, whole file (v0.1)",
+    "n_malicious": 333,
+    "n_benign": 447,
+    "recall": 0.7868,
+    "fpr": 0.085,
+    "auc": 0.9377
+  },
+  {
+    "kind": "attack category",
+    "held_out": "Instruction / Goal / Memory Manipulation",
+    "model": "TF-IDF, windowed (v0.2)",
+    "n_malicious": 333,
+    "n_benign": 447,
+    "recall": 0.8649,
+    "fpr": 0.0872,
+    "auc": 0.9562
+  },
+  {
+    "kind": "attack category",
+    "held_out": "Privilege / Tool / Authority Abuse",
+    "model": "TF-IDF, whole file (v0.1)",
+    "n_malicious": 196,
+    "n_benign": 447,
+    "recall": 0.9643,
+    "fpr": 0.0872,
+    "auc": 0.9783
+  },
+  {
+    "kind": "attack category",
+    "held_out": "Privilege / Tool / Authority Abuse",
+    "model": "TF-IDF, windowed (v0.2)",
+    "n_malicious": 196,
+    "n_benign": 447,
+    "recall": 0.9745,
+    "fpr": 0.0649,
+    "auc": 0.9936
+  },
+  {
+    "kind": "attack category",
+    "held_out": "Data Exfiltration / Disclosure",
+    "model": "TF-IDF, whole file (v0.1)",
+    "n_malicious": 68,
+    "n_benign": 447,
+    "recall": 0.9265,
+    "fpr": 0.1007,
+    "auc": 0.9625
+  },
+  {
+    "kind": "attack category",
+    "held_out": "Data Exfiltration / Disclosure",
+    "model": "TF-IDF, windowed (v0.2)",
+    "n_malicious": 68,
+    "n_benign": 447,
+    "recall": 0.8676,
+    "fpr": 0.094,
+    "auc": 0.9619
+  },
+  {
+    "kind": "attack category",
+    "held_out": "Credential Access",
+    "model": "TF-IDF, whole file (v0.1)",
+    "n_malicious": 65,
+    "n_benign": 447,
+    "recall": 0.6923,
+    "fpr": 0.0492,
+    "auc": 0.9464
+  },
+  {
+    "kind": "attack category",
+    "held_out": "Credential Access",
+    "model": "TF-IDF, windowed (v0.2)",
+    "n_malicious": 65,
+    "n_benign": 447,
+    "recall": 0.6769,
+    "fpr": 0.0537,
+    "auc": 0.9185
+  },
+  {
+    "kind": "attack category",
+    "held_out": "Resource / Availability Abuse",
+    "model": "TF-IDF, whole file (v0.1)",
+    "n_malicious": 60,
+    "n_benign": 447,
+    "recall": 0.8667,
+    "fpr": 0.0492,
+    "auc": 0.9738
+  },
+  {
+    "kind": "attack category",
+    "held_out": "Resource / Availability Abuse",
+    "model": "TF-IDF, windowed (v0.2)",
+    "n_malicious": 60,
+    "n_benign": 447,
+    "recall": 0.9,
+    "fpr": 0.0537,
+    "auc": 0.9875
+  },
+  {
+    "kind": "attack category",
+    "held_out": "Persistence / Control",
+    "model": "TF-IDF, whole file (v0.1)",
+    "n_malicious": 46,
+    "n_benign": 447,
+    "recall": 0.9783,
+    "fpr": 0.0559,
+    "auc": 0.9901
+  },
+  {
+    "kind": "attack category",
+    "held_out": "Persistence / Control",
+    "model": "TF-IDF, windowed (v0.2)",
+    "n_malicious": 46,
+    "n_benign": 447,
+    "recall": 0.9783,
+    "fpr": 0.0604,
+    "auc": 0.9964
+  }
+]

@@ -1,0 +1,28 @@
+# How cautious the review should be. A policy decides ORDER and DEPTH of human review.
+# No policy ever approves or blocks a skill.
+#
+# review_fpr      which validated alert level to use: the share of benign validation skills above it
+# escalate_on     rule severities that send a skill to the front of the queue
+# review_on       rule severities that ask for a review even when the wording score is low
+# watch           capabilities that always ask for a review in this setting, whatever their severity
+personal:
+  title: Personal use
+  summary: Fewest interruptions. Raises clear warning signs only.
+  review_fpr: 0.05
+  escalate_on: []
+  review_on: [serious]
+  watch: []
+enterprise:
+  title: Enterprise
+  summary: Also reviews stronger signs, such as sending data out, administrator rights or very wide permissions.
+  review_fpr: 0.10
+  escalate_on: [serious]
+  review_on: [serious, attention]
+  watch: [permissions]
+high_security:
+  title: High security
+  summary: Reviews anything where a rule notices commands, network use, secrets, file changes or hidden content.
+  review_fpr: 0.20
+  escalate_on: [serious, attention]
+  review_on: [serious, attention]
+  watch: [permissions, network, shell, files, secrets, obfuscation]

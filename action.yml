@@ -1,0 +1,30 @@
+name: SkillGuard scan
+description: List AI agent skill files (SKILL.md) that need a human review. Uses rules only and never blocks on findings.
+inputs:
+  path:
+    description: Folder to scan
+    default: "."
+  policy:
+    description: personal, enterprise or high_security
+    default: personal
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-python@v5
+      with: { python-version: "3.12" }
+    # PYTHONSAFEPATH stops Python from importing modules out of the repository being scanned.
+    - shell: bash
+      env: { PYTHONSAFEPATH: "1" }
+      run: python -m pip install --quiet pyyaml==6.0.3
+    - shell: bash
+      env:   # passed as data, never pasted into the script
+        PYTHONSAFEPATH: "1"
+        PYTHONPATH: "${{ github.action_path }}/src"
+        SCAN_PATH: "${{ inputs.path }}"
+        POLICY: "${{ inputs.policy }}"
+      run: |
+        status=0
+        python -m skillguard.cli scan --rules-only --policy "$POLICY" -- "$SCAN_PATH" > "$RUNNER_TEMP/skillguard.txt" || status=$?
+        # Indented, so text from a scanned folder cannot start a workflow command or close a code block.
+        sed 's/^/    /' "$RUNNER_TEMP/skillguard.txt" | tee -a "$GITHUB_STEP_SUMMARY"
+        exit $status

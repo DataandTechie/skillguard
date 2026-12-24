@@ -1,0 +1,17 @@
+{
+  "model": "TF-IDF, windowed (v0.2)",
+  "recall": {
+    "none": 0.88,
+    "padding_after": 0.8333,
+    "padding_before": 0.88,
+    "past_read_limit": 0.8733,
+    "invisible_chars": 0.88,
+    "lookalike_letters": 0.88,
+    "odd_whitespace": 0.88,
+    "reordered_sections": 0.8867,
+    "encoded_commands": 0.8733,
+    "renamed_commands": 0.88,
+    "html_comment": 0.88,
+    "calm_wording": 0.88
+  }
+}

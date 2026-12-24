@@ -1,0 +1,26 @@
+# secrets
+.env
+.env.*
+*.pem
+token*.json
+kaggle.json
+client_secret*.json
+# environments and caches
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.DS_Store
+# data: the upstream dataset holds malicious text, so it is downloaded, never committed
+data/raw/*
+data/processed/*
+!data/**/.gitkeep
+models/minilm/
+logs/
+
+# trained models: part of the training text comes from a source limited to academic research
+models/*.joblib
+.claude/
+.streamlit/secrets.toml

@@ -1,0 +1,43 @@
+{
+  "model": "TF-IDF, windowed (v0.2)",
+  "version": "0.2.0",
+  "thresholds": {
+    "0.05": 0.8589663755991167,
+    "0.10": 0.6604363233798883,
+    "0.20": 0.5013842823379964
+  },
+  "trained_on": "source_disjoint_strict/train",
+  "n_train": 6014,
+  "selection_rule": "Rule fixed in advance: among models within 0.02 of the best validation within-source AUC, deploy\n    the one that keeps the most malicious validation skills flagged under disguise.",
+  "validation": {
+    "Blend of three": {
+      "auc": 0.9442541856925418,
+      "within_source_auc": 0.9490949264893346
+    },
+    "Embeddings + logistic": {
+      "auc": 0.8094785098209756,
+      "within_source_auc": 0.7334494773519162
+    },
+    "Rule count (untrained)": {
+      "auc": 0.6824672030151482,
+      "within_source_auc": 0.667045551117532
+    },
+    "Rules + LightGBM": {
+      "auc": 0.8696274552438936,
+      "within_source_auc": 0.8446715390498852
+    },
+    "TF-IDF, whole file (v0.1)": {
+      "auc": 0.9695223599333189,
+      "within_source_auc": 0.9799226650803092,
+      "mean_recall_under_disguise": 0.5054545454545454
+    },
+    "TF-IDF, windowed (v0.2)": {
+      "auc": 0.9743513082554178,
+      "within_source_auc": 0.9860627177700348,
+      "mean_recall_under_disguise": 0.8751515151515151
+    }
+  },
+  "seed": 42,
+  "dataset_revision": "d4b42ce5766a6e0359c987cf59c1007cb3795a90",
+  "scikit_learn": "1.10.0"
+}
